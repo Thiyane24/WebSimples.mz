@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+/* WebSimples Technology — tema
+   Alabastro quente, carvão profundo, azul editorial.
+   O esmeralda fica reservado aos CTA de conversão. */
+
+@theme {
+  --color-paper: #f4f2ec;
+  --color-paper-2: #eae6dc;
+  --color-paper-3: #ded9cc;
+  --color-ink: #161616;
+  --color-ink-soft: #45423d;
+  --color-muted: #6e6a62;
+  --color-signal: #3155d6;
+  --color-signal-ink: #2442ad;
+  --color-signal-on-night: #a9b9ff;
+  --color-live: #1e8e5a;
+  --color-wa: #1e8e5a;
+  --color-wa-hover: #18754a;
+  --color-night: #161616;
+  --color-night-2: #1f1f1f;
+  --color-on-night: #f4f2ec;
+
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 0.96rem + 0.18vw, 1.075rem);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+    line-height: 1.06;
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background-color: color-mix(in oklab, var(--color-signal) 26%, transparent);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-signal);
+    outline-offset: 3px;
+    border-radius: 3px;
+  }
+}
+
+/* Revelação ao scroll: curta e com ease-out, para quem.scroll rápido
+   nunca apanhe uma secção vazia. O atraso em cascata é limitado a 60 ms. */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 0.34s ease-out,
+    transform 0.34s ease-out;
+  transition-delay: var(--d, 0ms);
+}
+.js [data-reveal].is-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Grelha de esquema técnico do herói */
+.hero-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(22, 22, 22, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 22, 22, 0.06) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9), transparent 78%);
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9), transparent 78%);
+}
+
+/* Barras do mini-relatório */
+@keyframes bar-grow {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+.demo-bar {
+  transform-origin: bottom;
+  animation: bar-grow 0.34s ease-out backwards;
+  animation-delay: var(--bar-delay, 0ms);
+}
+
+/* Traço de circuito da secção "como trabalhamos" */
+.trace-line {
+  fill: none;
+  stroke: rgba(22, 22, 22, 0.28);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+@keyframes status-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+.status-dot {
+  animation: status-pulse 1.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .js [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}
