@@ -7,6 +7,7 @@ import { Hero } from "./Hero";
 import { PainStrip } from "./PainStrip";
 import { Process } from "./Process";
 import { Products } from "./Products";
+import { Projects } from "./Projects";
 import { ScrollReveal } from "./ScrollReveal";
 import { Services } from "./Services";
 
@@ -33,6 +34,7 @@ export function Site({
         <Hero c={c} locale={locale} />
         <PainStrip c={c} />
         <Services c={c} />
+        <Projects c={c} locale={locale} />
         <Products c={c} locale={locale} />
         <Process c={c} />
         <Contact c={c} locale={locale} />

@@ -8,7 +8,7 @@ import type { Locale } from "@/content/site";
 
 export const CONTACTO = {
   /** Número de WhatsApp em formato internacional, só dígitos (258 + número). */
-  whatsapp: "258840000000",
+  whatsapp: "60176170951",
   email: "websimples.mz@gmail.com",
   instagram: "@websimples.mz",
 } as const;
@@ -19,10 +19,14 @@ const MENSAGENS = {
     geral: "Olá WebSimples! Vi o vosso site e gostaria de falar sobre um projecto.",
     insightzone:
       "Olá WebSimples! Gostaria de ver uma demonstração do InsightZone.",
+    conceitoBica:
+      "Olá WebSimples! Vi o conceito de Cafetaria & Menu Interativo no vosso site e quero algo parecido para o meu negócio.",
   },
   en: {
     geral: "Hello WebSimples! I saw your site and would like to talk about a project.",
     insightzone: "Hello WebSimples! I'd like to see an InsightZone demo.",
+    conceitoBica:
+      "Hello WebSimples! I saw the Café & Interactive Menu concept on your site and I want something similar for my business.",
   },
 } as const;
 

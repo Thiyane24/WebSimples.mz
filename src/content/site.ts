@@ -98,6 +98,27 @@ export interface SiteContent {
     nota: { antes: string; link: string; depois: string };
   };
 
+  projetos: {
+    eyebrow: string;
+    titulo: string;
+    conceito: {
+      categoria: string;
+      badge: string;
+      titulo: string;
+      descricao: string;
+      destaques: string[];
+      ctaPrimario: string;
+      ctaSecundario: string;
+      demoUrl: string;
+      imagem: string;
+      imagemAlt: string;
+      previewAria: string;
+      vistaHero: string;
+      vistaMenu: string;
+      dicaScroll: string;
+    };
+  };
+
   produtos: {
     eyebrow: string;
     titulo: string;
@@ -165,6 +186,7 @@ const pt: SiteContent = {
   skip: "Saltar para o conteúdo",
   navegacao: [
     { href: "#servicos", label: "Soluções" },
+    { href: "#projetos", label: "Projetos" },
     { href: "#produtos", label: "Produtos" },
     { href: "#processo", label: "Como trabalhamos" },
     { href: "#contacto", label: "Contacto" },
@@ -318,6 +340,34 @@ const pt: SiteContent = {
     },
   },
 
+  projetos: {
+    eyebrow: "Projetos & Conceitos",
+    titulo: "Conceitos desenhados para negócios reais.",
+    conceito: {
+      categoria: "01 / WEBSITES & MENU DIGITAL",
+      badge: "CONCEITO • DEMONSTRAÇÃO",
+      titulo: "Cafetaria & Menu Interativo (Conceito)",
+      descricao:
+        "Conceito de website mobile-first para cafetarias e restauração em Maputo. Combina identidade visual forte, menu digital interativo com preços em Meticais e pedido rápido sem complicações.",
+      destaques: [
+        "Design Mobile-First",
+        "Menu Digital Interativo",
+        "Carregamento Rápido",
+      ],
+      ctaPrimario: "Ver demonstração ao vivo",
+      ctaSecundario: "Quero algo parecido para o meu negócio",
+      demoUrl: "https://bicawebsite-illustration.vercel.app/",
+      imagem: "/images/bica-conceito-mobile.jpg",
+      imagemAlt:
+        "Pré-visualização mobile do conceito Bica Maputo com a secção hero e o menu digital interactivo em Meticais",
+      previewAria:
+        "Pré-visualização interactiva em telemóvel do conceito Cafetaria & Menu Interativo",
+      vistaHero: "Secção hero",
+      vistaMenu: "Menu digital",
+      dicaScroll: "Deslize no ecrã ou alterne a vista",
+    },
+  },
+
   produtos: {
     eyebrow: "Produtos",
     titulo: "Construímos os nossos próprios produtos.",
@@ -416,6 +466,7 @@ const en: SiteContent = {
   skip: "Skip to content",
   navegacao: [
     { href: "#servicos", label: "Solutions" },
+    { href: "#projetos", label: "Projects" },
     { href: "#produtos", label: "Products" },
     { href: "#processo", label: "How we work" },
     { href: "#contacto", label: "Contact" },
@@ -565,6 +616,34 @@ const en: SiteContent = {
       antes: "Not sure which one you need?",
       link: "Start with a conversation",
       depois: "and the answer is often smaller than you think.",
+    },
+  },
+
+  projetos: {
+    eyebrow: "Projects & Concepts",
+    titulo: "Concepts designed for real businesses.",
+    conceito: {
+      categoria: "01 / WEBSITES & DIGITAL MENU",
+      badge: "CONCEPT • DEMO",
+      titulo: "Café & Interactive Menu (Concept)",
+      descricao:
+        "Mobile-first website concept for cafés and restaurants in Maputo. Combines a strong visual identity, an interactive digital menu priced in Meticais, and fast, frictionless ordering.",
+      destaques: [
+        "Mobile-First Design",
+        "Interactive Digital Menu",
+        "Fast Loading",
+      ],
+      ctaPrimario: "View live demo",
+      ctaSecundario: "I want something similar for my business",
+      demoUrl: "https://bicawebsite-illustration.vercel.app/",
+      imagem: "/images/bica-conceito-mobile.jpg",
+      imagemAlt:
+        "Mobile preview of the Bica Maputo concept showing the hero section and interactive digital menu priced in Meticais",
+      previewAria:
+        "Interactive mobile preview of the Café & Interactive Menu concept",
+      vistaHero: "Hero section",
+      vistaMenu: "Digital menu",
+      dicaScroll: "Scroll inside or switch view",
     },
   },
 

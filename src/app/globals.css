@@ -14,6 +14,7 @@
   --color-signal: #3155d6;
   --color-signal-ink: #2442ad;
   --color-signal-on-night: #a9b9ff;
+  --color-terracotta: #c8643b;
   --color-live: #1e8e5a;
   --color-wa: #1e8e5a;
   --color-wa-hover: #18754a;
@@ -124,6 +125,22 @@
 }
 .status-dot {
   animation: status-pulse 1.8s ease-in-out infinite;
+}
+
+/* Barra de deslocação discreta dentro do frame de telemóvel */
+.phone-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(22, 22, 22, 0.22) transparent;
+}
+.phone-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.phone-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.phone-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(22, 22, 22, 0.22);
+  border-radius: 9999px;
 }
 
 @media (prefers-reduced-motion: reduce) {
